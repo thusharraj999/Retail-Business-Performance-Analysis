@@ -208,25 +208,13 @@ An interactive six-page Power BI dashboard was developed to monitor retail busin
 Retail-Business-Performance-Analysis/
 │
 ├── 01_Dataset/
-│   └── superstore_retail_data.csv
-│
 ├── 02_Python_Analysis/
-│   ├── Python_Notebooks/
-│   └── Analysis_Outputs/
-│
 ├── 03_SQL_Analysis/
-│   └── Retail_Business_Performance_Analysis.sql
-│
 ├── 04_Power_BI_Dashboard/
-│   └── Retail_Business_Performance_Dashboard.pbix
-│
 ├── 05_Project_Reports/
-│
 ├── 06_Dashboard_Screenshots/
-│
 └── README.md
 ```
-
 
 ## Skills Demonstrated
 
