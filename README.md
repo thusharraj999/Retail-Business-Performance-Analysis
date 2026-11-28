@@ -202,6 +202,27 @@ An interactive six-page Power BI dashboard was developed to monitor retail busin
 - Shipping and discount performance analysis.
 
 
+### Dashboard Preview
+
+#### 1. Executive Overview
+![Executive Overview](06_Dashboard_Screenshots/01_Executive_Overview.png)
+
+#### 2. Sales Performance
+![Sales Performance](06_Dashboard_Screenshots/02_Sales_Performance.png)
+
+#### 3. Product & Category Analysis
+![Product & Category Analysis](06_Dashboard_Screenshots/03_Product_Category_Analysis.png)
+
+#### 4. Regional Performance
+![Regional Performance](06_Dashboard_Screenshots/04_Regional_Performance.png)
+
+#### 5. Customer Analysis
+![Customer Analysis](06_Dashboard_Screenshots/05_Customer_Analysis.png)
+
+#### 6. Shipping & Discount Analysis
+![Shipping & Discount Analysis](06_Dashboard_Screenshots/06_Shipping_Discount_Analysis.png)
+
+
 ## Project Structure
 
 ```text
@@ -267,3 +288,6 @@ The analysis identified key revenue drivers, profitable and loss-making products
 The findings highlight opportunities to improve product profitability, optimize discount strategies, strengthen customer retention, and enhance operational performance.
 
 Overall, this project strengthened my practical skills in data analysis, SQL, business intelligence, data visualization, and data-driven decision-making.
+
+
+
