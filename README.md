@@ -222,6 +222,8 @@ Retail-Business-Performance-Analysis/
 │
 ├── 05_Project_Reports/
 │
+├── 06_Dashboard_Screenshots/
+│
 └── README.md
 ```
 
