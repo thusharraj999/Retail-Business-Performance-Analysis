@@ -1,0 +1,8 @@
+Business_Area,Key_Finding,Recommended_Action,Priority
+Product Performance,"Cubify CubeX Double Head Printer generated a loss of $8,879.97","Review product pricing, procurement costs and discount strategy",High
+Category Performance,"Furniture Tables generated a loss of $17,753.21","Reassess furniture pricing, costs and promotional discounts",High
+Regional Performance,Central region has the lowest profit margin at 7.92%,Investigate regional costs and product mix,Medium
+State Performance,"Texas generated the largest state-level loss of $25,729.36","Review pricing, discounts and order profitability in Texas",High
+Customer Performance,"Cindy Stewart generated a customer-level loss of $6,626.39",Analyze individual order profitability and discount usage,Medium
+Discount Strategy,"70% discount group generated a loss of $40,300.57",Introduce stricter discount approvals and minimum margin controls,High
+Shipping Performance,Standard Class accounts for the highest order volume,Monitor shipping costs and operational efficiency,Medium
